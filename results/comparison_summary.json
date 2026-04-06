@@ -1,0 +1,23 @@
+{
+  "evaluated_samples": 112,
+  "ari_mean": 0.8665706659615401,
+  "nmi_mean": 0.9033791105867222,
+  "purity_mean": 0.9606297795665412,
+  "candidate_recall_mean": 0.9426296894255796,
+  "external_mapped_ratio_mean": 1.0,
+  "n_gt_loops_mean": 3.7410714285714284,
+  "n_pred_loops_mean": 3.5714285714285716,
+  "matched_loops_mean": 3.544642857142857,
+  "missed_gt_loops_mean": 0.19642857142857142,
+  "extra_pred_loops_mean": 0.026785714285714284,
+  "mean_matched_iou_mean": 0.9179057043185352,
+  "mean_best_iou_gt_mean": 0.9013505079516853,
+  "mean_best_iou_pred_mean": 0.9167304685161832,
+  "mean_matched_pred_to_gt_size_ratio_mean": 0.9921892497472632,
+  "mean_matched_gt_to_pred_size_ratio_mean": 1.0882752362584973,
+  "eps": 0.35,
+  "min_samples": 20,
+  "candidate_ply_dir": "/root/projects/coarse_boundary_pointnetpp/data/test_results_filtered_ply_split6k_clean_ratio20_fullmap",
+  "candidate_match_tol": 1e-05,
+  "use_boundary_mask": true
+}

@@ -1,0 +1,4 @@
+total_samples=112
+ready_for_cutting=97
+need_loopcount_repair=15
+ready_ratio=0.8661

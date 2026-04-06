@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+outputs/
+*.pth
+*.pt
+*.npz
+*.npy
+*.ply
+*.obj
+*.stl
+.DS_Store

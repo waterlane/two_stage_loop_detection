@@ -1,6 +1,34 @@
 # Two-Stage Loop Extraction For Curve Fitting And Mesh Cutting
 
-This repository is a cleaned showcase of a two-stage 3D loop extraction pipeline for downstream curve fitting and mesh cutting.
+This repository is a showcase of a two-stage loop extraction pipeline focused on the core task of finding clean cutting loops from noisy surface samples.
+
+## Showcase
+
+If you want the README to communicate the contribution quickly, use a single horizontal 4-panel image with this story:
+
+1. Point cloud
+2. Reconstruction result
+3. Cutting lines
+4. Final cut result
+
+### Suggested figure layout
+
+Use one horizontal image as the main README showcase, and keep the single-panel versions in case you want to zoom into a specific step.
+
+<p align="center">
+	<img src="docs/showcase_row.png" width="100%" />
+</p>
+
+The individual panels are also available in `docs/`:
+
+- `showcase_pointcloud.png`: the dense surface point cloud
+- `showcase_reconstruction.png`: the reconstructed mesh used for loop visualization
+- `showcase_cutting_lines.png`: fitted cutting lines rendered over mesh
+- `showcase_final_mesh.png`: final cut mesh rendered as triangles
+
+If you want to emphasize your actual contribution, add one sentence below the figure:
+
+> The main contribution of this repository is robust loop extraction and loop refinement for downstream mesh cutting, rather than the final cutting itself.
 
 ## Method Overview
 
@@ -54,7 +82,7 @@ For downstream cutting, samples are split into:
 - `src/stage2`: stage-2 embedding, clustering, and evaluation code
 - `scripts`: runnable command templates
 - `results`: exported comparison and gating summaries
-- `docs`: reserved for figures and method diagrams
+- `docs`: figures used by the README showcase
 
 ## Quick Start
 
@@ -95,10 +123,10 @@ Main outputs are stored under `results/`:
 
 - The scripts are templates. Replace `/path/to/...` with your local paths.
 - Large datasets and full checkpoints are intentionally not included.
-- This showcase repository focuses on method and reproducibility.
+- This showcase repository focuses on method presentation and reproducibility.
 
 ## Suggested GitHub Presentation Flow
 
-1. Put one pipeline figure into `docs/`.
-2. Put one qualitative failure-case figure into `docs/`.
-3. Add repo URL plus a concise method paragraph in your CV/SOP.
+1. Put one showcase figure block into `docs/` and reference it in the README.
+2. Add one failure-case comparison figure if you want to show robustness.
+3. Add a short sentence describing that the main goal is loop extraction for cutting, not only the final cut mesh.
